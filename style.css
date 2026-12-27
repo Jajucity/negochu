@@ -1,0 +1,100 @@
+/* 게임과 같은 종이 느낌. 종이 테두리는 게임 그림에 색만 입힌 것(img/b-*.png) */
+@font-face { font-family: "Title"; src: url(img/title.woff) format("woff"); font-display: swap; }
+:root { --ink: #1b191f; --soft: #5c5663; --cream: #fff8e7; --paper: #fffdf6; --green: #c9ecd2; --lilac: #e4d8fb; --yellow: #ffd257; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: var(--cream); font: 500 18px/1.65 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, p, figure, ol, ul { margin: 0; }
+h2, h3, summary, .btn, .n { font-family: "Title", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 400; }
+h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.2; margin-bottom: 28px; text-align: center; }
+h3 { font-size: 24px; line-height: 1.3; margin-bottom: 4px; }
+a { color: inherit; text-underline-offset: 3px; }
+.wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+.narrow { max-width: 780px; }
+p, figcaption { text-wrap: pretty; }
+.center { text-align: center; }
+
+/* 첫 화면 */
+.hero { background: linear-gradient(#b5e3fd, #e6f7ff); padding: 44px 0 70px; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 44px; align-items: center; }
+.say h1 { margin: 0 0 18px; }
+.lead { font-size: 21px; }
+.get, .phone { margin-top: 24px; }
+.phone p { margin-bottom: 14px; }
+.meta { margin-top: 10px; color: var(--soft); font-size: 16px; }
+.hero .shot { rotate: 1.2deg; }
+.shot { width: 100%; border-radius: 16px; border: 4px solid var(--ink); box-shadow: 0 7px 0 rgba(27, 25, 31, .16); background: #d9e6ea; }
+
+/* 단추 */
+.btn { display: inline-block; border: 1px solid transparent; border-image: url(img/b-cream.png) 64 fill / 32px / 0 round; padding: 13px 28px 20px; font-size: 21px; line-height: 1.2; text-decoration: none; color: var(--ink); background: none; cursor: pointer; transition: transform .12s; }
+.btn.yellow { border-image-source: url(img/b-yellow.png); }
+.btn.big { font-size: 32px; padding: 22px 54px 30px; }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(2px); }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 4px solid #2f74d0; outline-offset: 3px; border-radius: 10px; }
+
+/* 칸마다 바탕색 */
+section { padding: 64px 0 72px; border-top: 4px solid var(--ink); }
+.cream { background: var(--cream); }
+.top { border-top: 0; min-height: 100vh; }
+.top p { margin: 14px 0; }
+.green { background: var(--green); }
+.lilac { background: var(--lilac); }
+
+.cards { display: grid; gap: 30px 26px; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 38px; }
+figcaption { padding: 14px 4px 0; line-height: 1.55; }
+
+/* 차례 */
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+.steps li { position: relative; padding: 34px 26px 32px; }
+.steps li, .paper, details, .blue-note { border: 1px solid transparent; border-image: url(img/b-paper.png) 56 fill / 28px / 0 round; }
+.n { position: absolute; left: 14px; top: -20px; width: 50px; height: 50px; line-height: 46px; text-align: center; font-size: 25px; border-radius: 50%; border: 4px solid var(--ink); background: var(--yellow); }
+.blue-note { margin-top: 34px; padding: 34px 32px 38px; display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 34px; align-items: center; }
+.blue-note p + p { margin-top: 10px; }
+.small { font-size: 16px; color: var(--soft); }
+.win { position: relative; background: #1c63b7; color: #fff; border: 4px solid var(--ink); border-radius: 8px; padding: 20px 22px 74px; font-size: 16px; }
+.win strong { display: block; font-size: 22px; font-weight: 600; margin-bottom: 12px; }
+.win i { display: block; height: 9px; border-radius: 5px; background: rgba(255, 255, 255, .32); margin-bottom: 9px; }
+.win i.s { width: 62%; }
+.more { display: inline-block; margin-top: 8px; text-decoration: underline; }
+.run { position: absolute; right: 20px; bottom: 18px; background: rgba(255, 255, 255, .18); border: 2px solid #fff; padding: 4px 26px; }
+.win em { display: inline-block; width: 26px; height: 26px; line-height: 26px; margin-right: 8px; text-align: center; font-style: normal; font-weight: 700; border-radius: 50%; background: var(--yellow); color: var(--ink); }
+.tip { margin: 34px auto 0; max-width: 760px; text-align: center; }
+
+/* 궁금한 것 */
+details { padding: 18px 26px 24px; margin-bottom: 14px; }
+summary { font-size: 21px; cursor: pointer; }
+details p { margin-top: 10px; }
+.hash { font: 15px/1.5 Consolas, monospace; word-break: break-all; }
+.news { margin-top: 54px; }
+.paper { padding: 26px 30px 32px; }
+.paper ul { padding-left: 20px; }
+.paper small { font: 500 16px "Malgun Gothic", sans-serif; color: var(--soft); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 9px 8px; border-bottom: 2px dashed rgba(27, 25, 31, .18); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+
+footer { background: #a9ddb8; border-top: 4px solid var(--ink); padding: 34px 20px 44px; text-align: center; }
+footer img { margin: 0 auto 8px; }
+footer p + p { margin-top: 10px; }
+
+@media (max-width: 860px) {
+  body { font-size: 17px; }
+  .hero { padding: 26px 0 48px; }
+  .two { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .say { text-align: center; }
+  .lead { font-size: 19px; }
+  .btn.big { font-size: 27px; padding: 20px 44px 28px; }
+  section { padding: 48px 0 54px; }
+  .three, .pair, .steps, .blue-note { grid-template-columns: minmax(0, 1fr); }
+  .pair { margin-top: 30px; }
+  .steps { gap: 38px; }
+  .blue-note { padding: 28px 24px 34px; gap: 22px; }
+  .win { max-width: 340px; }
+  td, th { padding: 8px 5px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
