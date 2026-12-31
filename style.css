@@ -45,6 +45,7 @@ section { padding: 64px 0 72px; border-top: 4px solid var(--ink); }
 
 .cards { display: grid; gap: 30px 26px; }
 .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cards + .cards { margin-top: 38px; }
 figcaption { padding: 14px 4px 0; line-height: 1.55; }
 
@@ -90,7 +91,7 @@ footer p + p { margin-top: 10px; }
   .lead { font-size: 19px; }
   .btn.big { font-size: 27px; padding: 20px 44px 28px; }
   section { padding: 48px 0 54px; }
-  .three, .steps, .blue-note { grid-template-columns: minmax(0, 1fr); }
+  .three, .pair, .steps, .blue-note { grid-template-columns: minmax(0, 1fr); }
   .cards + .cards { margin-top: 30px; }
   .steps { gap: 38px; }
   .blue-note { padding: 28px 24px 34px; gap: 22px; }

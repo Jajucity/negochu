@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>네고추의 놀이터 · 무료로 받기</title>
-<meta name="description" content="친구들과 초대 코드로 모여 노는 윈도우용 3D 놀이터. 이미지에 웃긴 제목을 짓는 '제목학원'을 할 수 있어요.">
+<meta name="description" content="친구들과 초대 코드로 모여 노는 윈도우용 3D 놀이터. 제목학원, 점프맵, 난투, 고추 옮기기, 고추 뺏기 다섯 가지 놀이를 할 수 있어요.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#c3e8fd">
 <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
 <link rel="preload" href="img/title.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css?1.4.0">
+<link rel="stylesheet" href="style.css?1.16.0">
 </head>
 <body>
 
@@ -25,17 +25,17 @@
   <div class="wrap two">
     <div class="say">
       <h1><img src="img/logo.webp" alt="네고추의 놀이터" width="1100" height="356"></h1>
-      <p class="lead">친구들과 초대 코드로 모여 노는 3D 놀이터예요.<br>첫 놀이는 이미지에 웃긴 제목을 짓는 <b>제목학원</b>!</p>
+      <p class="lead">친구들과 초대 코드로 모여 노는 3D 놀이터예요.<br>웃긴 제목 짓기부터 난투까지, <b>다섯 가지 놀이</b>가 있어요!</p>
       <div class="get">
-        <a class="btn yellow big" id="get" href="https://github.com/Jajucity/negochu/releases/download/v1.4.0/negochu-playground.zip">무료로 받기</a>
-        <p class="meta">윈도우 10·11 컴퓨터용 · 92MB · 1.4.0판</p>
+        <a class="btn yellow big" id="get" href="https://github.com/Jajucity/negochu/releases/download/v1.16.0/negochu-playground.zip">무료로 받기</a>
+        <p class="meta">윈도우 10·11 컴퓨터용 · 124MB · 1.16.0판</p>
       </div>
       <div class="phone" id="phone" hidden>
         <p><b>이 게임은 윈도우 컴퓨터에서만 돼요.</b><br>컴퓨터에서 이 주소를 열면 받을 수 있어요.</p>
         <button class="btn yellow big" id="send" type="button" hidden>주소 보내기</button>
         <button class="btn yellow big" id="copy" type="button">주소 복사하기</button>
         <p class="meta" id="copied" aria-live="polite">jajucity.github.io/negochu</p>
-        <p class="meta"><a href="https://github.com/Jajucity/negochu/releases/download/v1.4.0/negochu-playground.zip">그래도 파일 받기 (92MB)</a></p>
+        <p class="meta"><a href="https://github.com/Jajucity/negochu/releases/download/v1.16.0/negochu-playground.zip">그래도 파일 받기 (124MB)</a></p>
       </div>
     </div>
     <img class="shot" src="img/park.webp" width="1280" height="720" alt="알록달록한 놀이터에 토끼와 사람 캐릭터들이 모여 손을 흔드는 모습">
@@ -46,15 +46,28 @@
 
 <section class="cream">
   <div class="wrap">
-    <h2>이렇게 놀아요</h2>
+    <h2>다섯 가지 놀이</h2>
+    <div class="cards pair">
+      <figure><img class="shot" loading="lazy" src="img/jump.webp" width="1280" height="720" alt="구름 위에 놓인 장난감 기찻길을 토끼가 미끄러져 가는 모습"><figcaption><h3>점프맵</h3>구름 위의 발판을 뛰어 끝까지 가요. 다 같이 깨거나, 누가 먼저 가는지 경주해요. 맵은 할 때마다 새로 섞여요.</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="img/brawl.webp" width="1280" height="720" alt="용암 위 바위에서 토끼가 친구를 때려 하늘로 날려 보내는 모습"><figcaption><h3>난투</h3>치고받아서 친구를 맵 밖으로 날려 보내요. 갈고리로 끌어오고, 방패로 막고, 집게로 집어 던져요.</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="img/tail.webp" width="1280" height="720" alt="엉덩이에 새빨간 고추가 붙은 토끼가 옥상에서 친구를 쫓는 모습"><figcaption><h3>고추 옮기기</h3>매운 고추가 엉덩이에 착! 터지기 전에 친구에게 넘기고, 마지막까지 살아남으면 이겨요.</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="img/grab.webp" width="1280" height="720" alt="머리 위에 고추를 탑처럼 쌓은 친구들이 비탈에서 다투는 모습"><figcaption><h3>고추 뺏기</h3>고추를 머리 위에 탑처럼 쌓아요. 친구를 날려 보내면 그 친구의 고추가 와르르 쏟아져요.</figcaption></figure>
+    </div>
+    <p class="tip">제목학원은 세 명부터, 나머지 놀이는 <b>혼자서도</b> 할 수 있어요. 한 방에 여덟 명까지 들어와요.</p>
+  </div>
+</section>
+
+<section class="lilac">
+  <div class="wrap">
+    <h2>제목학원은 이렇게 놀아요</h2>
     <div class="cards three">
       <figure><img class="shot" loading="lazy" src="img/pick.webp" width="1280" height="720" alt="술래가 이미지를 고르는 화면"><figcaption><h3>이미지를 올리면</h3>술래가 고르거나, 모두의 이미지에서 무작위로 나와요.</figcaption></figure>
       <figure><img class="shot" loading="lazy" src="img/reveal.webp" width="1280" height="720" alt="큰 화면 앞에서 한 사람이 자기 제목을 말하는 장면"><figcaption><h3>제목을 짓고</h3>한 명씩 앞에 나와 제목을 밝혀요.</figcaption></figure>
-      <figure><img class="shot" loading="lazy" src="img/result.webp" width="1280" height="720" alt="투표 결과가 나오는 화면"><figcaption><h3>제일 웃긴 제목에 투표</h3>표를 가장 많이 받은 사람이 1점! 3명부터 8명까지 할 수 있어요.</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="img/result.webp" width="1280" height="720" alt="투표 결과가 나오는 화면"><figcaption><h3>제일 웃긴 제목에 투표</h3>표를 가장 많이 받은 사람이 1점! 세 명부터 여덟 명까지 할 수 있어요.</figcaption></figure>
     </div>
     <div class="cards three">
       <figure><img class="shot" loading="lazy" src="img/long.webp" width="1280" height="720" alt="무대에 선 친구의 말풍선에 긴 이야기가 가득하고, 글이 말풍선 아래로 쭉 넘쳐 나온 장면"><figcaption><h3>제목은 마음껏 길게</h3>글자 수 제한이 없어요. 소설처럼 길게 쓰면 칸 밖으로 쭉 넘쳐 나와요.</figcaption></figure>
-      <figure><img class="shot" loading="lazy" src="img/fall.webp" width="1280" height="720" alt="거인이 된 토끼가 쿵 내려앉아 친구들이 나동그라지고, 옆에서는 둘이 까만 안경을 쓰고 춤추는 모습"><figcaption><h3>기다릴 땐 놀이터에서</h3>뛰고, 밀치고, 같이 춤추고, 거인이 되어 쿵 내려앉아요.</figcaption></figure>
+      <figure><img class="shot" loading="lazy" src="img/fall.webp" width="1280" height="720" alt="거인이 된 토끼가 쿵 내려앉아 친구들이 나동그라지고, 옆에서는 둘이 까만 안경을 쓰고 춤추는 모습"><figcaption><h3>모일 때까지는 놀이터에서</h3>뛰고, 밀치고, 같이 춤추고, 거인이 되어 쿵 내려앉아요.</figcaption></figure>
       <figure><img class="shot" loading="lazy" src="img/face.webp" width="1280" height="720" alt="캐릭터 얼굴에 안경과 콧수염을 그리고 초록 페인트를 부은 화면"><figcaption><h3>내 모습은 내 마음대로</h3>머리와 옷, 출 춤을 고르고, 얼굴은 직접 그리고 페인트도 부어요.</figcaption></figure>
     </div>
   </div>
@@ -90,7 +103,7 @@
     <ol class="steps">
       <li><b class="n">1</b><div><h3>한 명이 방 만들기</h3><p>'방 만들기'를 누르면 초대 코드 여섯 글자가 나와요. 친구들에게 보내 주세요.</p></div></li>
       <li><b class="n">2</b><div><h3>나머지는 들어가기</h3><p>첫 화면에 그 코드를 적고 '들어가기'를 눌러요.</p></div></li>
-      <li><b class="n">3</b><div><h3>모이면 시작</h3><p>세 명이 모이면 할 수 있어요. 늦게 온 친구도 중간에 들어올 수 있어요.</p></div></li>
+      <li><b class="n">3</b><div><h3>모이면 시작</h3><p>방장이 [Tab] 창에서 놀이를 골라 시작해요. 늦게 온 친구도 중간에 들어올 수 있어요.</p></div></li>
     </ol>
     <p class="tip">초대 코드는 <b>아는 친구에게만</b> 보내 주세요. 컴퓨터끼리 바로 이어지는 방식이라, 같은 방 사람은 서로의 인터넷 주소(IP)를 알아낼 수 있어요.</p>
   </div>
@@ -101,13 +114,13 @@
     <h2>궁금한 것</h2>
     <details><summary>새 판이 나오면 다시 받아야 하나요?</summary><p>아니요. 게임을 켤 때 새 판이 있으면 저절로 받아서 바꿔요. 이름과 꾸민 모습, 설정은 그대로 남아요.</p></details>
     <details><summary>친구와 안 이어져요</summary><p>방을 다른 친구가 만들어 보세요. 학교·회사·PC방 인터넷이나 휴대폰 핫스팟은 막혀 있을 수 있어요. VPN을 켰다면 끄고 해 보세요. 그래도 안 되면 창에 나오는 '까닭 번호'를 복사해서 게임을 준 사람에게 보내 주세요.</p></details>
-    <details><summary>휴대폰이나 맥에서도 되나요?</summary><p>아니요. 지금은 윈도우 10·11 (64비트) 컴퓨터에서만 돼요. 빈자리는 600MB쯤 있으면 돼요.</p></details>
+    <details><summary>휴대폰이나 맥에서도 되나요?</summary><p>아니요. 지금은 윈도우 10·11 (64비트) 컴퓨터에서만 돼요. 빈자리는 800MB쯤 있으면 돼요.</p></details>
     <details><summary>지우고 싶어요</summary><p>게임 폴더를 지우면 돼요. 이름과 꾸민 모습까지 지우려면 내 사용자 폴더에 있는 '네고추의 놀이터 자료' 폴더도 지우세요.</p></details>
-    <details><summary>받은 파일이 맞는지 확인하고 싶어요</summary><p>1.4.0판 압축 파일의 SHA-256 값이에요. 받은 파일의 값과 똑같으면 이 사이트의 파일이 맞아요.</p><p class="hash">5ce7681cca1624296e53e87cb341a877762ee046a09e6d221980bac0e048cdfb</p></details>
+    <details><summary>받은 파일이 맞는지 확인하고 싶어요</summary><p>1.16.0판 압축 파일의 SHA-256 값이에요. 받은 파일의 값과 똑같으면 이 사이트의 파일이 맞아요.</p><p class="hash">fd4524f9ad36ece18cef17e7d0ef3426df2196ea548935ec8d3d1c5192e357f2</p></details>
     <h2 class="news">새 소식</h2>
     <div class="paper">
-      <h3>1.4.0판 <small>2026년 12월 27일</small></h3>
-      <ul><li>제목을 글자 수 제한 없이 쓸 수 있어요. 소설처럼 길게 써도 되고, 칸보다 길면 칸 밖으로 쭉 넘쳐 나와요. 예전처럼 40글자까지로 바꿀 수도 있어요.</li><li>제목 쓰는 시간을 5분, 10분, 20분, 30분이나 &#x27;모두 낼 때까지&#x27;로도 고를 수 있어요. 모두 내면 바로 넘어가고, 낸 뒤에도 시간 안에는 고칠 수 있어요.</li><li>긴 제목은 밝힐 때 천천히 올라가요. 휠로 넘겨 읽고, 누르면 크게 볼 수 있어요. 모두 &#x27;다 읽었어요&#x27;를 누르면 바로 다음 제목으로 넘어가요.</li><li>쓰는 도중에 연결이 끊기거나 게임이 끝나도 쓰던 글이 남아 있어요.</li><li>1.3 판을 켜 둔 친구와는 같은 방에 못 들어가요. 친구들도 모두 게임을 껐다 켜면 새 판으로 바뀌어요.</li></ul>
+      <h3>1.16.0판 <small>2026년 12월 31일</small></h3>
+      <ul><li>새 놀이가 네 가지 생겼어요! 점프맵, 난투, 고추 옮기기, 고추 뺏기예요. 방장이 [Tab] 창에서 골라요. 혼자서도 해 볼 수 있어요.</li><li>점프맵: 구름 위의 발판을 뛰어 끝까지 가요. 다 같이 깨거나, 누가 먼저 가는지 경주해요. 맵은 할 때마다 새로 섞여요.</li><li>난투: 친구를 때려서 맵 밖으로 날려 보내요. 두 대까지는 밀려나고, 세 대째에 멀리 날아가요. 오른쪽 클릭은 고른 무기예요. 갈고리, 방패, 집게가 있고, 사람은 크레용 폭탄, 네고추는 거대 당근도 쓸 수 있어요.</li><li>고추 옮기기: 매운 고추가 엉덩이에 붙어요. 터지기 전에 친구를 3대 쳐서 넘겨요. 마지막까지 살아남으면 이겨요.</li><li>고추 뺏기: 친구를 3대 쳐서 날려 보내면, 그 친구가 가진 고추의 절반이 쏟아져요. 3분 뒤에 가장 많이 가진 사람이 이겨요.</li><li>난투와 고추 놀이를 혼자 시작하면 연습 상대 셋이 와요.</li><li>제목학원의 라운드 수를 숫자로 바로 적을 수 있어요. 방장이 고른 방 설정은 다음에도 그대로 남아 있어요.</li><li>사람의 머리 모양에 &#x27;뾰족 머리&#x27;가 생겼어요.</li><li>주먹을 뻗을 때 팔이 옆으로 벌어지던 것을 고쳤어요. 이제 앞으로 곧게 나가요.</li><li>의자에 앉아서 반응을 하면 계속 움직이던 것과, 아주 가끔 게임이 갑자기 꺼지던 것도 고쳤어요.</li><li>1.4 판을 켜 둔 친구와는 같은 방에 못 들어가요. 친구들도 모두 게임을 껐다 켜면 새 판으로 바뀌어요.</li></ul>
     </div>
   </div>
 </section>
